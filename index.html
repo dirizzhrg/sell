@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ GABMINIMAL B&W Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">GABMINIMAL.</div>
+        <nav>
+            <a href="#shop">สินค้า</a>
+            <button id="cart-btn">🛒 ตะกร้า (<span id="cart-count">0</span>)</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>สินค้าเพื่อคนเหล่ท่อ</h1>
+	        <h1></h1>
+        </section>
+
+        <section id="shop" class="product-grid">
+
+            <div class="product-card" data-name="เสื้อยืด Oversize" data-price="890">
+                <div class="product-image">
+                    <img src="images/tshirt-black.jpg" alt="เสื้อยืดสีดำมินิมอล">
+                </div>
+                <div class="product-info">
+                    <h3>เสื้อยืด Oversize</h3>
+                    <p class="price">890 THB</p>
+                    <button class="add-to-cart-btn">เพิ่มลงตะกร้า</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-name="กระเป๋าหนัง Minimal" data-price="2500">
+                <div class="product-image">
+                    <img src="images/bag-minimal.jpg" alt="กระเป๋าหนังเรียบง่าย">
+                </div>
+                <div class="product-info">
+                    <h3>กระเป๋าหนัง Minimal</h3>
+                    <p class="price">2,500 THB</p>
+                    <button class="add-to-cart-btn">เพิ่มลงตะกร้า</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-name="นาฬิกาข้อมือ B&W" data-price="4200">
+                <div class="product-image">
+                    <img src="images/watch-bw.jpg" alt="นาฬิกาข้อมือขาวดำ">
+                </div>
+                <div class="product-info">
+                    <h3>นาฬิกาข้อมือ B&W</h3>
+                    <p class="price">4,200 THB</p>
+                    <button class="add-to-cart-btn">เพิ่มลงตะกร้า</button>
+                </div>
+            </div>
+            
+            <div class="product-card" data-name="นาฬิกาข้อมือ Minimal" data-price="3500">
+                <div class="product-image">
+                    <img src="images/watch-minimal.jpg" alt="นาฬิกาข้อมือ Minimal">
+                </div>
+                <div class="product-info">
+                    <h3>นาฬิกาข้อมือ Minimal</h3>
+                    <p class="price">3,500 THB</p>
+                    <button class="add-to-cart-btn">เพิ่มลงตะกร้า</button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+<footer>
+        <div class="footer-content">
+            <div class="info-policy">
+                <p>FACEBOOK: Gab Hirun</p>
+		<p>LINE: GABOVER</p>
+		<p>TEL: 085-555-64766</p>
+		<p>MAIL: DIRIZZHRG@GMAIL.COM</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2025 Minimal B&W. All rights reserved.</p>
+    </footer>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>🛒 ตะกร้าสินค้า</h2>
+            <ul id="cart-items">
+            </ul>
+            <div class="cart-total">
+                <p>รวมทั้งหมด: <span id="cart-total-amount">0</span> THB</p>
+            </div>
+            <button class="checkout-btn">สั่งซื้อสินค้า</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

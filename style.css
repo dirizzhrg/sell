@@ -1,0 +1,312 @@
+/* Global Reset and Font */
+body {
+    font-family: 'Kanit', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    color: #333;
+    /* 📌 แก้ไข: ลบ padding-bottom ที่เคยใช้สำหรับ Fixed Footer ออก */
+    /* padding-bottom: 200px; */ 
+}
+
+/* Typography */
+h1, h2, h3 {
+    margin: 0 0 10px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Header and Navigation */
+header {
+    background-color: #fff;
+    border-bottom: 1px solid #ccc;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px; /* ปรับให้ใหญ่ขึ้นเล็กน้อยเพื่อให้ดูเด่น */
+    font-weight: 700;
+    color: #000;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-right: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #000;
+    border-bottom: 2px solid #000;
+}
+
+#cart-btn {
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700; /* ปรับเป็น 700 เพื่อให้เด่นกว่าเดิม */
+    margin-left: 10px;
+    text-transform: uppercase;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 100px 20px;
+    margin-bottom: 40px; /* เพิ่มระยะห่างด้านล่าง */
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+/* Product Grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; /* ลด gap ลงเล็กน้อยให้กระชับขึ้น */
+    padding: 0 50px; /* แก้ไข padding ให้ดูดีขึ้น */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background-color: #fff;
+    border: 1px solid #eee;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05); /* เพิ่มเงาเบาๆ */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Image Handling (ควบคุมรูปภาพไม่ให้ล้น) */
+.product-image {
+    height: 350px;
+    overflow: hidden;
+    background-color: #e0e0e0;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h3 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.price {
+    font-size: 24px; /* ปรับให้ใหญ่ขึ้น */
+    font-weight: 700;
+    color: #000;
+    margin: 10px 0 15px 0; /* ปรับ margin */
+}
+
+.add-to-cart-btn {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #000;
+    padding: 12px 25px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: 700;
+    transition: background-color 0.3s, color 0.3s;
+    width: 100%;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+/* --- Footer (ส่วนท้ายที่ตามเนื้อหา) --- */
+footer {
+    /* 📌 แก้ไข: นำคุณสมบัติ fixed ออก และใช้ margin-top เพื่อดัน Footer ลงไปล่างสุด */
+    
+    text-align: center;
+    padding: 30px 20px 15px 20px;
+    background-color: #000;
+    color: #fff;
+    
+    /* คุณสมบัติที่ควรใช้: */
+    margin-top: 50px; /* เพิ่มระยะห่างจากเนื้อหาด้านบน */
+    width: 100%; /* กว้างเต็มจอ */
+    z-index: 10;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    gap: 100px; 
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    text-align: left;
+}
+
+.footer-content h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #555; 
+    padding-bottom: 5px;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.footer-content a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-content a:hover {
+    color: #ccc;
+}
+
+.copyright {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #333;
+    font-size: 12px;
+}
+
+/* --- Modal (Cart Popup) --- */
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 200;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4); 
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 10% auto; 
+    padding: 30px;
+    border: 1px solid #888;
+    width: 90%; /* ปรับให้กว้างขึ้นเล็กน้อยสำหรับมือถือ */
+    max-width: 500px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.close-btn {
+    color: #000; /* เปลี่ยนเป็นสีดำ */
+    float: right;
+    font-size: 30px; /* ปรับขนาด */
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Cart List Styling */
+#cart-items {
+    list-style: none;
+    padding: 0;
+    border-top: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+#cart-items li {
+    padding: 15px 0; /* เพิ่ม padding */
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* จัดให้อยู่กึ่งกลางแนวตั้ง */
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item-details {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* รูปภาพในตะกร้า */
+.cart-item-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+}
+
+.cart-item-text {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+}
+
+.cart-item-text span:first-child {
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 3px;
+}
+
+.cart-item-price {
+    font-weight: 700;
+    color: #000;
+}
+
+.cart-total {
+    text-align: right;
+    font-size: 22px; /* ปรับขนาด */
+    font-weight: 700;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 2px solid #000;
+}
+
+.checkout-btn {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    width: 100%;
+    margin-top: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+    cursor: pointer;
+}
